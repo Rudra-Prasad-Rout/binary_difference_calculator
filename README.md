@@ -1,4 +1,4 @@
-# ⚡ HALF SUBTRACTOR USING RASPBERRY PI PICO 2
+# ⚡ HALF SUBTRACTOR USING RASPBERRY PI PICO 
 
 <p align="center">
   <b>A Digital Logic Design Project</b><br>
@@ -24,7 +24,7 @@ This project demonstrates the working of a Half Subtractor using a **Raspberry P
 
 | Component | Quantity |
 |---|:---:|
-| Raspberry Pi Pico 2 | 1 |
+| Raspberry Pi Pico | 1 |
 | Push Buttons | 2 |
 | LEDs | 2 |
 | Resistors | 2 |
@@ -77,7 +77,7 @@ When the switches are pressed in different combinations, the LEDs respond accord
 
 ## 🛠️ Hardware Implementation
 
-The circuit is implemented using a Raspberry Pi Pico 2.
+The circuit is implemented using a Raspberry Pi Pico .
 
 The two input switches provide binary signals, while the two LEDs display the Difference and Borrow outputs.
 
@@ -89,7 +89,7 @@ The Raspberry Pi Pico 2 processes the inputs using a Python program in Thonny ID
 
 - **Programming Language:** MicroPython
 - **IDE:** Thonny
-- **Microcontroller:** Raspberry Pi Pico 2
+- **Microcontroller:** Raspberry Pi Pico 
 
 ---
 
@@ -107,7 +107,7 @@ The Raspberry Pi Pico 2 processes the inputs using a Python program in Thonny ID
 
 The Half Subtractor project demonstrates how binary subtraction can be performed using digital logic.
 
-By using two input switches and two output LEDs with the Raspberry Pi Pico 2, we can understand the relationship between binary inputs, Difference, and Borrow outputs.
+By using two input switches and two output LEDs with the Raspberry Pi Pico , we can understand the relationship between binary inputs, Difference, and Borrow outputs.
 
 This project provides a practical introduction to **Digital Electronics, Boolean Algebra, and Embedded Systems**.
 
