@@ -27,7 +27,7 @@ This project demonstrates the working of a Half Subtractor using a **Raspberry P
 | Raspberry Pi Pico | 1 |
 | Push Buttons | 2 |
 | LEDs | 2 |
-| Resistors | 2 |
+| Resistors | 4 |
 | Breadboard | 1 |
 | Jumper Wires | As required |
 
